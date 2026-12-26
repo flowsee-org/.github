@@ -2,61 +2,71 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp">
-    <img src="assets/hero-light.webp" alt="استودیو فلوسی — طراحی برای رشد، استراتژی برای ماندگاری" width="100%">
+    <img src="assets/hero-light.webp" alt="Flowsee Studio — Design for Growth, Strategy for Longevity" width="100%">
   </picture>
 </p>
 
 <div align="center">
 
-# Flowsee · استودیو فلوسی
+# Flowsee Studio
 
-**استودیوی طراحی برند و تجربهٔ دیجیتال**
+**Digital Marketing · Brand Identity · Digital Experience**
+
+We help ambitious brands grow through strategy, design, content and technology.
 
 <p align="center">
-  <a href="https://flowsee.ir"><img src="https://img.shields.io/badge/-flowsee.ir-FE5400?style=for-the-badge" alt="وب‌سایت فلوسی"></a> <a href="https://flowsee.ir/en"><img src="https://img.shields.io/badge/-English-193C4D?style=for-the-badge" alt="English"></a> <a href="https://www.instagram.com/flowsee.ir/"><img src="https://img.shields.io/badge/-Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="اینستاگرام"></a> <a href="https://t.me/flowseeadmin"><img src="https://img.shields.io/badge/-Telegram-111827?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="تلگرام"></a> <a href="https://x.com/flowseeir"><img src="https://img.shields.io/badge/-X-111827?style=for-the-badge" alt="ایکس"></a> <a href="https://github.com/flowsee-org"><img src="https://img.shields.io/badge/-GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="گیت‌هاب"></a>
+  <a href="https://flowsee.ir/en"><img src="https://img.shields.io/badge/-flowsee.ir-FE5400?style=for-the-badge" alt="Website"></a> <a href="https://www.instagram.com/flowsee.ir/"><img src="https://img.shields.io/badge/-Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"></a> <a href="https://t.me/flowseeadmin"><img src="https://img.shields.io/badge/-Telegram-111827?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"></a> <a href="https://x.com/flowseeir"><img src="https://img.shields.io/badge/-X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X"></a> <a href="https://github.com/flowsee-org"><img src="https://img.shields.io/badge/-GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a> <a href="mailto:flowseeadmin@gmail.com"><img src="https://img.shields.io/badge/-Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
 </p>
 
 </div>
 
-<div dir="rtl">
+## Who We Are
 
-## ما که هستیم؟
+**Flowsee** is a digital marketing and design studio based in Iran. From the first idea to the final detail, we bring brand identity, digital products and content together — helping businesses earn trust, stand out and grow online.
 
-**فلوسی** یک استودیوی طراحی برند و تجربهٔ دیجیتال است؛ از استراتژی و هویت بصری تا محصولات دیجیتال و تولید محتوا. ما تمام نقاط تماس کسب‌وکار شما را طوری طراحی و اجرا می‌کنیم که در نگاه اول اعتماد بسازد، پیام برند را روشن منتقل کند و به رشد واقعی کسب‌وکار کمک کند.
-
-## خدمات ما
-
-| هویت بصری | تجربهٔ دیجیتال | تولید محتوا |
+| Strategy-led | Design-driven | Growth-focused |
 | :---: | :---: | :---: |
-| استراتژی و هویت برند | طراحی رابط و تجربهٔ کاربری | استراتژی و برنامهٔ محتوا |
-| طراحی لوگو و سیستم بصری | طراحی و توسعهٔ وب‌سایت و فروشگاه | بازاریابی شبکه‌های اجتماعی |
-| طراحی بسته‌بندی محصول | طراحی و توسعهٔ اپلیکیشن | تدوین ویدیو و آموزش تیم‌ها |
+| Every decision starts with your goals, audience and market. | Clean, purposeful design that makes your brand impossible to ignore. | We treat every launch as a starting point, not the finish line. |
 
-## رویکرد ما
+## What We Do
 
-| ۰۱ · کشف | ۰۲ · طراحی | ۰۳ · ساخت | ۰۴ · رشد |
+| Brand Identity & Strategy | UI/UX Design | Social Media Marketing |
+| :---: | :---: | :---: |
+| A distinctive, consistent identity for your brand. | Simple, intuitive and purposeful digital experiences. | Content and meaningful connections with your audience. |
+
+| Video Editing & Production | Product Packaging Design | Training & Team Development |
+| :---: | :---: | :---: |
+| Video content that introduces and grows your brand. | Your brand personality, expressed in production-ready packaging. | Practical, focused training that helps teams grow. |
+
+## How We Work
+
+| 01 · Discover | 02 · Design | 03 · Build | 04 · Grow |
 | :---: | :---: | :---: | :---: |
-| شناخت کسب‌وکار، مخاطب و اهداف | خلق هویت، تجربه و محتوای منسجم | پیاده‌سازی دقیق، تمیز و تست‌شده | همراهی، اندازه‌گیری و بهبود مستمر |
+| We learn about your business, audience and goals. | We shape the strategy, identity and experience. | We bring it to life with clean code, sharp content and attention to detail. | We launch, measure and keep improving for long-term growth. |
 
-## پروژه‌های متن‌باز
+## Featured Work
 
-<a href="https://github.com/flowsee-org/bentoui">
-  <img src="https://raw.githubusercontent.com/flowsee-org/bentoui/main/public/preview/banner.png" alt="BentoUI — کیت چیدمان Bento Grid برای React، TypeScript و Tailwind CSS 4" width="100%">
-</a>
-
-**BentoUI** یک کیت چیدمان مدرن Bento Grid برای React، TypeScript و Tailwind CSS 4 است که بر پایهٔ سیستم طراحی فلوسی ساخته شده؛ با پشتیبانی بومی از راست‌به‌چپ (RTL) و چپ‌به‌راست (LTR)، تم روشن و تاریک و مجوز متن‌باز MIT.
-
-[پیش‌نمایش زنده](https://flowsee-org.github.io/bentoui/) · [مخزن BentoUI](https://github.com/flowsee-org/bentoui) · [همهٔ پروژه‌های گیت‌هاب](https://github.com/orgs/flowsee-org/repositories)
-
-## منتخب کارها
-
-| <a href="https://flowsee.ir/projects/ebrahimi"><img src="https://flowsee.ir/assets/previews/16-4d7f831a-1120.webp" alt="هویت بصری مرکز بازسازی خودرو ابراهیمی" width="100%"></a> | <a href="https://flowsee.ir/projects/ima-movies"><img src="https://flowsee.ir/assets/previews/ima-movies-9fea2842-1120.webp" alt="طراحی رابط و تجربهٔ کاربری ایما موویز" width="100%"></a> | <a href="https://flowsee.ir/projects/exloot"><img src="https://flowsee.ir/assets/previews/exloot-cover-f9fd8c72-1120.webp" alt="طراحی رابط و تجربهٔ کاربری اکسلوت" width="100%"></a> |
+| <a href="https://flowsee.ir/projects/ebrahimi"><img src="https://flowsee.ir/assets/previews/16-4d7f831a-1120.webp" alt="Ebrahimi Car Restoration Center — brand identity" width="100%"></a> | <a href="https://flowsee.ir/projects/ima-movies"><img src="https://flowsee.ir/assets/previews/ima-movies-9fea2842-1120.webp" alt="Ima Movies — UI/UX design" width="100%"></a> | <a href="https://flowsee.ir/projects/exloot"><img src="https://flowsee.ir/assets/previews/exloot-cover-f9fd8c72-1120.webp" alt="Exloot — UI/UX design" width="100%"></a> |
 | :---: | :---: | :---: |
-| **[ابراهیمی](https://flowsee.ir/projects/ebrahimi)**<br>هویت بصری و برندینگ · مرکز بازسازی خودرو | **[ایما موویز](https://flowsee.ir/projects/ima-movies)**<br>طراحی رابط و تجربهٔ کاربری · پلتفرم پخش آنلاین | **[اکسلوت](https://flowsee.ir/projects/exloot)**<br>طراحی رابط و تجربهٔ کاربری · بازارگاه دارایی‌های دیجیتال |
+| **[Ebrahimi](https://flowsee.ir/projects/ebrahimi)**<br>Brand Identity · Car Restoration Center | **[Ima Movies](https://flowsee.ir/projects/ima-movies)**<br>UI/UX Design · Online Streaming Platform | **[Exloot](https://flowsee.ir/projects/exloot)**<br>UI/UX Design · Digital Asset Marketplace |
 
-[مشاهدهٔ همهٔ نمونه‌کارها](https://flowsee.ir/#portfolio)
+<p align="center"><a href="https://flowsee.ir/en#portfolio"><b>View all projects →</b></a></p>
 
-## فناوری‌ها و ابزارها
+## Open Source
+
+<p align="center">
+  <a href="https://github.com/flowsee-org/bentoui">
+    <img src="assets/bentoui.webp" alt="BentoUI — Bento Grid layout kit for React, TypeScript and Tailwind CSS 4" width="100%">
+  </a>
+</p>
+
+**BentoUI** is a modern Bento Grid layout kit for React, TypeScript and Tailwind CSS 4, built on Flowsee's design system — with native RTL & LTR support, light and dark themes and an MIT license.
+
+<p align="center">
+  <a href="https://flowsee-org.github.io/bentoui/"><b>Live preview</b></a> · <a href="https://github.com/flowsee-org/bentoui"><b>Source code</b></a> · <a href="https://github.com/orgs/flowsee-org/repositories"><b>All repositories</b></a>
+</p>
+
+## Tools & Technologies
 
 <p align="center">
   <sub><b>DESIGN</b></sub><br>
@@ -85,34 +95,18 @@
   <img src="https://img.shields.io/badge/Go-111827?style=for-the-badge&logo=go&logoColor=FE5400" alt="Go">
 </p>
 
-## شروع همکاری
+## Let's Work Together
 
-پروژه‌ای در ذهن دارید؟ از یک ایدهٔ اولیه تا یک محصول کامل، خوشحال می‌شویم دربارهٔ آن گفت‌وگو کنیم.
+Have a project in mind? Whether you are launching a new brand, redesigning your website or growing your presence online, we would love to hear about it.
 
 <p align="center">
-  <a href="https://flowsee.ir"><img src="https://img.shields.io/badge/-Start%20a%20project-FE5400?style=for-the-badge" alt="شروع پروژه"></a> <a href="https://wa.me/989109027628"><img src="https://img.shields.io/badge/-WhatsApp-111827?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="واتس‌اپ"></a> <a href="mailto:flowseeadmin@gmail.com"><img src="https://img.shields.io/badge/-Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="ایمیل"></a>
+  <a href="https://flowsee.ir/en"><img src="https://img.shields.io/badge/-Start%20a%20project-FE5400?style=for-the-badge" alt="Start a project"></a> <a href="https://wa.me/989109027628"><img src="https://img.shields.io/badge/-WhatsApp-111827?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp"></a> <a href="mailto:flowseeadmin@gmail.com"><img src="https://img.shields.io/badge/-Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
 </p>
 
 <p align="center">
-  <sub>ایران · <a href="tel:+989109027628">۰۹۱۰۹۰۲۷۶۲۸</a> · <a href="https://flowsee.ir/blog">مجلهٔ فلوسی</a> · <a href="https://flowsee.ir/en">English</a></sub>
+  <sub>Iran · <a href="tel:+989109027628">+98 910 902 7628</a> · <a href="https://flowsee.ir/blog">Blog</a> · <a href="https://flowsee.ir/en">flowsee.ir/en</a></sub>
 </p>
 
-</div>
-
-<div dir="ltr">
-
-## English
-
-**Flowsee** is a brand and digital experience studio based in Iran. From the first sketch to the final line of code, we bring brand identity, digital products and content together to help businesses grow.
-
-- **Brand identity** — strategy, logo, visual systems and packaging
-- **Digital experience** — UX/UI, web, commerce and mobile applications
-- **Content** — social media, video production and team training
-
-[Website](https://flowsee.ir/en) · [Open source](https://github.com/orgs/flowsee-org/repositories) · [Email](mailto:flowseeadmin@gmail.com) · [Instagram](https://www.instagram.com/flowsee.ir/) · [X](https://x.com/flowseeir)
-
-</div>
-
-<div align="center">
-  <sub><span dir="ltr">© 2026 Flowsee Studio</span> · طراحی و توسعه با ❤️ در استودیو فلوسی</sub>
-</div>
+<p align="center">
+  <sub>© 2026 Flowsee Studio · Designed &amp; developed with ❤️ in Iran</sub>
+</p>
