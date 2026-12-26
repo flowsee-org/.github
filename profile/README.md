@@ -32,20 +32,6 @@ We help ambitious brands grow through strategy, design, content and technology.
 
 <p align="center"><a href="https://flowsee.ir/en#portfolio"><b>View all projects →</b></a></p>
 
-## Open Source
-
-<p align="center">
-  <a href="https://github.com/flowsee-org/bentoui">
-    <img src="assets/bentoui.webp" alt="BentoUI — Bento Grid layout kit for React, TypeScript and Tailwind CSS 4" width="100%">
-  </a>
-</p>
-
-**BentoUI** is a modern Bento Grid layout kit for React, TypeScript and Tailwind CSS 4, built on Flowsee's design system — with native RTL & LTR support, light and dark themes and an MIT license.
-
-<p align="center">
-  <a href="https://flowsee-org.github.io/bentoui/"><b>Live preview</b></a> · <a href="https://github.com/flowsee-org/bentoui"><b>Source code</b></a> · <a href="https://github.com/orgs/flowsee-org/repositories"><b>All repositories</b></a>
-</p>
-
 ## Tools & Technologies
 
 <p align="center">
