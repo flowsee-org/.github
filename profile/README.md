@@ -24,26 +24,6 @@ We help ambitious brands grow through strategy, design, content and technology.
 
 **Flowsee** is a digital marketing and design studio based in Iran. From the first idea to the final detail, we bring brand identity, digital products and content together — helping businesses earn trust, stand out and grow online.
 
-| Strategy-led | Design-driven | Growth-focused |
-| :---: | :---: | :---: |
-| Every decision starts with your goals, audience and market. | Clean, purposeful design that makes your brand impossible to ignore. | We treat every launch as a starting point, not the finish line. |
-
-## What We Do
-
-| Brand Identity & Strategy | UI/UX Design | Social Media Marketing |
-| :---: | :---: | :---: |
-| A distinctive, consistent identity for your brand. | Simple, intuitive and purposeful digital experiences. | Content and meaningful connections with your audience. |
-
-| Video Editing & Production | Product Packaging Design | Training & Team Development |
-| :---: | :---: | :---: |
-| Video content that introduces and grows your brand. | Your brand personality, expressed in production-ready packaging. | Practical, focused training that helps teams grow. |
-
-## How We Work
-
-| 01 · Discover | 02 · Design | 03 · Build | 04 · Grow |
-| :---: | :---: | :---: | :---: |
-| We learn about your business, audience and goals. | We shape the strategy, identity and experience. | We bring it to life with clean code, sharp content and attention to detail. | We launch, measure and keep improving for long-term growth. |
-
 ## Featured Work
 
 | <a href="https://flowsee.ir/projects/ebrahimi"><img src="https://flowsee.ir/assets/previews/16-4d7f831a-1120.webp" alt="Ebrahimi Car Restoration Center — brand identity" width="100%"></a> | <a href="https://flowsee.ir/projects/ima-movies"><img src="https://flowsee.ir/assets/previews/ima-movies-9fea2842-1120.webp" alt="Ima Movies — UI/UX design" width="100%"></a> | <a href="https://flowsee.ir/projects/exloot"><img src="https://flowsee.ir/assets/previews/exloot-cover-f9fd8c72-1120.webp" alt="Exloot — UI/UX design" width="100%"></a> |
